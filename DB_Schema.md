@@ -1,1 +1,1 @@
-![image](https://github.com/Ahmad-Shaukat/Capstone-JobUp/assets/81026951/6689356a-f28a-4918-a9df-08b21e940509)
+![image](https://github.com/Ahmad-Shaukat/Capstone-JobUp/assets/81026951/0a01df5a-6b36-4405-bd27-d104f6ab8c14)
