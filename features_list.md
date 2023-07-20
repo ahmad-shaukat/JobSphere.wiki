@@ -6,8 +6,8 @@ JobSphere, is a web application designed to simplify the process of managing int
 
 - Users can sign up, login, and logout.
 - Users can navigate the site using demo account.
-- Users can use certain features without logging in (eg. interviews, projects, jobs and dashboard)
-- Logged in users are directed to dashboard, they can create interviews, projects and search for available jobs. 
+- Users can use certain features without logging in (eg. interviews, favorite job list, community page, jobs and dashboard)
+- Logged in users are directed to dashboard, they can create interviews, create favorite list, search and add available jobs to the favorite list.
 - Logged out users are directed to homepage. 
 
 ## 3. Profile/Dashboard
@@ -20,20 +20,23 @@ JobSphere, is a web application designed to simplify the process of managing int
 
 - Create: Logged in users can create interviews, using type, position and location.
 - Read: Logged in users can see all of the interviews, including the ones pending, scheduled and declined. 
-- Update: Logged in users can update the satatus of the interviews.
+- Update: Logged in users can update the status of the interviews.
 - Delete: Logged in users can delete the interviews.
 
-## 3. Projects
-- Create: Logged in users can create projects, can add project info.
-- Read: Logged in users can view all the projects. Completed and In progress
-- Update: Logged in users can update the status of the project.
-- Delete: Logged in users can delete the projects. 
+## 3. Favorite List
+- Create: Logged in users can create favorite list.
+- Read: Logged in users can view all the favorite list. 
+- Update: Logged in users can update the list.
+- Delete: Logged in users can delete the list. 
+
+## 4. Adding jobs to the favorite list
+- user can add jobs to the favorite list. 
+- user can remove jobs from the favorite list. 
 
 ## 4. Discussion / Users interactions
-- Logged in users can see other users upcoming and declined interviews on community page. 
-- Logged in users can view Other users profile and see what projects they have done. 
+- Logged in users can see other users upcoming and declined interviews on community page.  
 - Logged in users can comment on upcoming and declined interviews of the other users. 
-    - Create: Logged in users can create comment belonging to certain job interviwe, upcoming or declined. 
+    - Create: Logged in users can create comment under pending, scheduled or declined interview.   
     - Read: Logged in users can see all the comments on a specific upcoming or decline interview. 
     - Update: Logged in user can update the comment. 
     - Delete: Logged in users can delete their comment.
